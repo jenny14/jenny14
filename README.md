@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋 I'm Jenny
 
-<!--
-**jenny14/jenny14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer specialized in Angular and .NET.
 
-Here are some ideas to get you started:
+## 🚀 Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+<img src="https://skillicons.dev/icons?i=angular,js,cs,dotnet,html,css,git,github" />
+</p>
+
+## 👩‍💻 About me
+
+Software developer focused on building web applications using Angular and .NET.
+
+Currently improving my full-stack development skills and building projects.
+
+## 🌐 Connect with me
+
+LinkedIn: https://www.linkedin.com/in/jennifer-andrea-quiceno-aristizabal/
