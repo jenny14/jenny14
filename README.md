@@ -1,4 +1,4 @@
-# Hi 👋 I'm Jenny
+# Hi 👋 I'm Jennifer Aristizabal
 
 💻 Full Stack Developer specialized in Angular and .NET.
 
